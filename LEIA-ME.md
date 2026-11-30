@@ -6,8 +6,8 @@ Timeline de animação frame a frame e ferramentas de animação para o Photosho
 
 ## Instalar
 
-1. Baixe o arquivo `Pegbar-x.y.z.ccx` na página de [Releases](../../releases).
-2. Feche o Photoshop e dê dois cliques no `.ccx`. O app da Creative Cloud instala e avisa que o plugin não vem do Marketplace: confirme.
+1. **Recomendado:** abra o [Pegbar no Adobe Marketplace](https://adobe.com/go/cc_plugins_discover_plugin?pluginId=2621069a&workflow=share) e clique em **Instalar**. A Creative Cloud instala e mantém o plugin atualizado.
+2. **Manual:** baixe o `Pegbar-x.y.z.ccx` na página de [Releases](../../releases), feche o Photoshop e dê dois cliques no arquivo.
 3. No Photoshop, abra **Plug-ins > Pegbar by Coffee Cat > Pegbar**.
 
 **Se o .ccx não instalar:** instale o *UXP Developer Tools* pela Creative Cloud, marque *Preferências > Plug-ins > Ativar modo de desenvolvedor*, reinicie o Photoshop e, no UXP Developer Tools, clique em **Add Plugin**, escolha `plugin/manifest.json` e clique em **Load**. Nesse modo é preciso carregar de novo a cada vez que o Photoshop abre.

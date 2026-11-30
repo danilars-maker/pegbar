@@ -3,6 +3,7 @@
 **Frame-by-frame animation for Photoshop 2025 / 2026.**
 A free UXP plugin made by an animator, for animators: a TVPaint-style timeline, onion skin, flipping, exposure control and drawing tools that Photoshop is missing.
 
+[![Get it on Adobe Marketplace](https://img.shields.io/badge/Adobe%20Marketplace-Install-FA0F00?style=for-the-badge)](https://adobe.com/go/cc_plugins_discover_plugin?pluginId=2621069a&workflow=share)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-%E2%98%95-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000)](https://buymeacoffee.com/studiocoffeecat)
 
 ![Pegbar panel](docs/img/pegbar-panel.png)
@@ -52,8 +53,8 @@ Keep the paper/background **outside** the `[ANIM]` group and draw on transparent
 
 ## Install
 
-1. Download `Pegbar-x.y.z.ccx` from the [Releases](../../releases) page.
-2. Close Photoshop and double-click the `.ccx`. Creative Cloud installs it (it warns that the plugin is not from the Marketplace: confirm).
+1. **Recommended:** open [Pegbar on the Adobe Marketplace](https://adobe.com/go/cc_plugins_discover_plugin?pluginId=2621069a&workflow=share) and click **Install**. Creative Cloud installs it and keeps it updated.
+2. **Manual:** download `Pegbar-x.y.z.ccx` from the [Releases](../../releases) page, close Photoshop and double-click the file.
 3. Open Photoshop › **Plugins › Pegbar by Coffee Cat › Pegbar**.
 
 **If the .ccx does not install:** install *UXP Developer Tools* from Creative Cloud, turn on *Preferences › Plugins › Enable Developer Mode*, then **Add Plugin** › choose `plugin/manifest.json` › **Load**.
